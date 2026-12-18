@@ -80,7 +80,7 @@ I build software for schools, pharmacies and small businesses, mostly with Larav
 <img src="assets/activity.svg" alt="Bar chart of my GitHub contributions per month" width="100%">
 
 <!-- activity:start -->
-<sub>217 contributions in the last 12 months</sub>
+<sub>219 contributions in the last 12 months</sub>
 <!-- activity:end -->
 
 ## Connect
